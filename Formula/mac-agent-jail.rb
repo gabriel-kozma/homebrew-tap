@@ -1,11 +1,11 @@
 # Template for the formula in gabriel-kozma/homebrew-tap. The release job in
-# .github/workflows/ci.yml fills in https://github.com/gabriel-kozma/mac-agent-jail/archive/refs/tags/v0.2.2.tar.gz and d94ae823b01969dca265e29e230417faa0730f05f0267702ecaf34d943d034ea for each v* tag and
+# .github/workflows/ci.yml fills in https://github.com/gabriel-kozma/mac-agent-jail/archive/refs/tags/v0.2.3.tar.gz and 28c8ce72b69052e65efd47b32cccc2dab387e0b7d07421698f98f1e3d913a179 for each v* tag and
 # pushes the result to Formula/mac-agent-jail.rb in the tap.
 class MacAgentJail < Formula
   desc "Run AI coding agents in a macOS Seatbelt sandbox confined to the project"
   homepage "https://github.com/gabriel-kozma/mac-agent-jail"
-  url "https://github.com/gabriel-kozma/mac-agent-jail/archive/refs/tags/v0.2.2.tar.gz"
-  sha256 "d94ae823b01969dca265e29e230417faa0730f05f0267702ecaf34d943d034ea"
+  url "https://github.com/gabriel-kozma/mac-agent-jail/archive/refs/tags/v0.2.3.tar.gz"
+  sha256 "28c8ce72b69052e65efd47b32cccc2dab387e0b7d07421698f98f1e3d913a179"
   license "GPL-3.0-only"
   head "https://github.com/gabriel-kozma/mac-agent-jail.git", branch: "master"
 
